@@ -29,7 +29,7 @@ L’idée de ce projet est de créer le site web pour Dancing Cube. Le site aura
 
 * Signalemnt d'un niveau à l’aide d’un formulaire. Catégories du signalement : [droits d’auteurs, offensant, autre] et explication du signalement) les admins reçoivent une notification et peuvent ensuite modifier ou supprimer le contenu
 * Le site est fonctionnel et disponible en ligne sur un hébergeur fourni par nos soins et non celui de l’école (fourni en cours de projet)
-* API : Téléchargement du contenu directement depuis le jeu (application Unity de tests utilisant faisant des requêtes au serveur)
+* API : Téléchargement du contenu directement depuis le jeu (application Unity de tests utilisant faisant des requêtes au serveur et permettant de prouver son fonctionnement)
 * Page d’accueil du site réalisé avec les informations de bases mises en page et quelques vidéos (les informations à y inscrire seront fournies en cours de projet si ce point est entamé par les élèves), inspirations / exemples :
   * https://beatsaber.com/ 
   * http://www.justshapesandbeats.com/
