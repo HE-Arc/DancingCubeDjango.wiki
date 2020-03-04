@@ -12,15 +12,15 @@ L’idée de ce projet est de créer le site web pour Dancing Cube. Le site aura
 * le premier axe permettra aux utilisateurs de comprendre le projet à l’aide notamment de la page d’accueil (vidéo d’explications, trailer, redirection sur les plateformes d’achats, etc…).
 * Le second axe permettra aux utilisateurs connectés de télécharger et de publier du contenu sur le site. Le contenu correspond à un ensemble de fichiers (.txt, .ogg, .mp3, .wav, .png, .jpg, etc…) organisés dans divers dossiers. Les utilisateurs connectés ou non auront donc la possibilité de publier leurs niveaux créés dans le jeu. Les utilisateurs connectés pourront noter les niveaux en indiquant s’ils étaient bien ou non (avec un système de pouce vers le haut / positif ou un pouce vers le bas / négatif).
 
-## Objectifs principaux
+## Objectifs principaux (MVP en gras)
 
-* Structure principale du site django
-* Comptes utilisateurs standard et admin (login, logout, register) -> email, nom d’utilisateur, mot de passe
-* Publication des niveaux  (page de publication d’un niveau -> accessible aux users co)
-  * Un niveau publié est un dossier contenant : un fichier audio (format .ogg, .mp3, .wav uniquement), une image (format .png, .jpg uniquement), plusieurs dossiers contenants chacun un fichier (format .dcl uniquement).
-* Modification et suppression des niveaux personnels publiés (admin tous)
-* Téléchargement de niveaux (user co ou non)
-* Système de notes des niveaux (user co)
+* **Structure principale du site django**
+* **Comptes utilisateurs standard et admin (login, logout, register) -> email, nom d’utilisateur, mot de passe**
+* **Publication des niveaux  (page de publication d’un niveau -> accessible aux users co)**
+  * **Un niveau publié est un dossier contenant : un fichier audio (format .ogg, .mp3, .wav uniquement), une image (format .png, .jpg uniquement), plusieurs dossiers contenants chacun un fichier (format .dcl uniquement).**
+* **Modification et suppression des niveaux personnels publiés (admin tous)**
+* **Téléchargement de niveaux (user co ou non)**
+* **Système de notes des niveaux (user co)**
 * Recherche des niveaux par catégorie (pourcent pouce vers le haut, les plus récents, nombre de téléchargements. Exemple : https://beatsaver.com/browse/rating)
 * Recherche de niveaux par texte (titre du niveau, nom de l’auteur, autre à voir)
 * Prise en main de l’hébergeur (fourni en cours de projet) et tentative de publication du site
